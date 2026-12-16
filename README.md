@@ -166,6 +166,6 @@ Last but not least, we're thankful to these companies for offering their service
 
 ## Setup on Crige
 
-This repository is a copy of https://github.com/excalidraw/excalidraw (Excalidraw), packaged so it can be added from the Crige marketplace. Install the packages with `pnpm install`, then build with `pnpm run build:app:docker` (the build without analytics). The built app is written to `excalidraw-app/build`, which is the folder that is served.
+This repository is a copy of https://github.com/excalidraw/excalidraw (Excalidraw), packaged so it can be added from the Crige marketplace. It holds the built app from the upstream repository, built with analytics turned off, so no build step is needed. `index.html` at the top of the repository is the page that is served.
 
 Licence: MIT. See the LICENSE file.
