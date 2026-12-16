@@ -11,8 +11,7 @@
   <a href="https://excalidraw.com"><b>Excalidraw Editor</b></a> ·
   <a href="https://plus.excalidraw.com/docs/sdk">Documentation</a> ·
   <a href="https://www.npmjs.com/package/@excalidraw/excalidraw">npm</a> ·
-  <a href="https://plus.excalidraw.com/blog">Blog</a> ·
-  <a href="https://plus.excalidraw.com">Excalidraw+</a>
+  <a href="https://plus.excalidraw.com/blog">Blog</a>
 </p>
 
 <p align="center">
@@ -93,22 +92,6 @@ export default function App() {
 ```
 
 Excalidraw fills its parent, so the parent needs a height. See [installation](https://plus.excalidraw.com/docs/sdk/excalidraw/installation) and [integration](https://plus.excalidraw.com/docs/sdk/excalidraw/integration) for Next.js and other setups.
-
-## Excalidraw+
-
-[Excalidraw+](https://plus.excalidraw.com) is the hosted workspace for teams, built on this editor. Using it also supports the open source project. On top of everything above, you get:
-
-- ☁️ **Unlimited scenes, saved to the cloud**: organized in collections, with a dashboard to find them again.
-- 👥 **Team workspaces**: access management, sharing with edit or view rights, read-only links and embeds.
-- 💬 **Comments, voice hangouts and screensharing**: discuss a scene where you draw it.
-- 🎞️ **Presentations**: turn frames into slides, present them live and export them to PDF or PPTX.
-- ✨ **More AI**: 100 requests a day for text to diagram and wireframe to code, or bring your own key.
-- 🤖 **MCP server and REST API**: let AI agents and scripts read and edit your scenes. See the [MCP](https://plus.excalidraw.com/docs/mcp) and [API](https://plus.excalidraw.com/docs/api) docs.
-- 🔌 **Integrations**: bring your scenes into the tools your team already works in.
-- 🏢 **Enterprise ready**: SSO (SAML or OIDC), admin controls for sharing and AI, and audit logs.
-- 🔐 **Security**: two-factor authentication that admins can require of every member, encryption at rest and in transit, daily backups and SOC 2 Type 2. See [security and compliance](https://plus.excalidraw.com/security-and-compliance).
-
-**[Try Excalidraw+ free for 14 days](https://plus.excalidraw.com)** · [Pricing](https://plus.excalidraw.com/pricing)
 
 ## Excalidraw CLI
 
